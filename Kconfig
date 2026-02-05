@@ -1,0 +1,9 @@
+menu "Dep1 Configuration"
+
+config DEP1_FEATURE_A
+    bool "Enable feature A in dep1"
+    default y
+    help
+      Enable feature A functionality
+
+endmenu
